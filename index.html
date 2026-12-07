@@ -11,6 +11,32 @@
     referrerpolicy="no-referrer" />
     <link rel="icon" type="image/x-icon" href="https://i.postimg.cc/hvsYrQyg/706078746-1478346050693050-15483.png">
 <body>
+
+    <!-- Hidden checkbox that controls closing the alert -->
+  <input type="checkbox" id="join-toggle">
+
+  <!-- Passcode Alert Modal -->
+  <div class="passcode-alert">
+    <div class="alert-card">
+      <h2>Passcode Required</h2>
+      <p>Enter local passcode to join the website.</p>
+
+      <!-- Change pattern="1234" to whatever passcode you want -->
+      <input 
+        type="password" 
+        class="code-input" 
+        pattern="9843" 
+        placeholder="••••" 
+        required
+      >
+
+      <div class="status-text"></div>
+
+      <!-- Button to join -->
+      <label for="join-toggle" class="join-btn">Join Website</label>
+    </div>
+  </div>
+
     <div class="profiles-card">
         
         <img onclick="window.location.reload() 
@@ -63,12 +89,12 @@
         </div>  
             </div>
             <div class="downloadfree">
-                <a href="#" 
+                <!-- <a href="#" 
                 download
                 rel="noopener" class="downloadfile">
                 ទាញ់យក FONT ខ្មែរដោយឥតគិតផ្លៃ
                 <i class="fa-solid fa-download"></i>
-                </a>
+                </a> -->
                     <!-- <div class="uploadfile">
                         <output>
                             <input type="file">
