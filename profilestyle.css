@@ -649,13 +649,8 @@ h2 {
     }
 }
 
-/* Hide the toggle checkbox */
-    #join-toggle {
-      display: none;
-    }
-
-    /* Fullscreen Alert Overlay */
-    .passcode-alert {
+/* Fullscreen Passcode Overlay */
+    .passcode-overlay {
       position: fixed;
       inset: 0;
       background: rgba(15, 23, 42, 0.96);
@@ -664,10 +659,16 @@ h2 {
       align-items: center;
       justify-content: center;
       z-index: 9999;
-      transition: opacity 0.3s ease, visibility 0.3s ease;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
     }
 
-    /* Modal Box */
+    /* Hide overlay when form action="#unlocked" sets :target */
+    #unlocked:target ~ .passcode-overlay {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
     .alert-card {
       background: #ffffff;
       padding: 2rem;
@@ -679,9 +680,9 @@ h2 {
     }
 
     .alert-card h2 {
-      font-size: 1.3rem;
+      font-size: 1.25rem;
       color: #0f172a;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.4rem;
     }
 
     .alert-card p {
@@ -690,7 +691,7 @@ h2 {
       margin-bottom: 1.25rem;
     }
 
-    /* Passcode Input Box */
+    /* Change pattern="1234" to your passcode */
     .code-input {
       width: 100%;
       padding: 0.75rem;
@@ -704,17 +705,14 @@ h2 {
       transition: border-color 0.2s;
     }
 
-    /* Red border if typing the wrong code */
     .code-input:not(:placeholder-shown):invalid {
       border-color: #ef4444;
     }
 
-    /* Green border when the exact code matches */
     .code-input:valid {
       border-color: #22c55e;
     }
 
-    /* Status Message */
     .status-text {
       font-size: 0.85rem;
       font-weight: 600;
@@ -723,7 +721,7 @@ h2 {
     }
 
     .code-input:invalid ~ .status-text::before {
-      content: "🔒 Enter valid passcode to unlock";
+      content: "🔒 Enter valid passcode to unlock ";
       color: #ef4444;
     }
 
@@ -732,41 +730,24 @@ h2 {
       color: #16a34a;
     }
 
-    /* Join Button (Locked by default) */
+    /* Submit button triggers on click or Enter inside the form */
     .join-btn {
-      display: block;
       width: 100%;
       padding: 0.8rem;
-      background: #94a3b8;
+      background: #346de7fa;
       color: #ffffff;
+      font-size: 1rem;
       font-weight: 600;
+      border: none;
       border-radius: 8px;
-      pointer-events: none; /* Prevents clicking when code is wrong */
-      opacity: 0.6;
-      user-select: none;
-      transition: all 0.2s ease;
-    }
-
-    /* Unlock the Join Button ONLY when the input matches the pattern */
-    .code-input:valid ~ .join-btn {
-      background: #2563eb;
-      pointer-events: auto; /* Allows clicking */
       cursor: pointer;
-      opacity: 1;
+      transition: background 0.2s;
     }
 
-    .code-input:valid ~ .join-btn:hover {
+    .join-btn:hover {
       background: #1d4ed8;
     }
 
-    /* Dismiss the overlay when the unlocked button is clicked */
-    #join-toggle:checked ~ .passcode-alert {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-
-    /* Main Website */
     .website-content {
       padding: 3rem;
       max-width: 800px;

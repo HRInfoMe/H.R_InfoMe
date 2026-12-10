@@ -1,113 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact_Info</title>
     <link rel="stylesheet" href="./profilestyle.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" 
-    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" 
-    crossorigin="anonymous" 
-    referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="icon" type="image/x-icon" href="https://i.postimg.cc/hvsYrQyg/706078746-1478346050693050-15483.png">
+
 <body>
 
-    <!-- Hidden checkbox that controls closing the alert -->
-  <input type="checkbox" id="join-toggle">
+    <!-- Target anchor activated when the form submits to #unlocked -->
+  <span id="unlocked"></span>
 
-  <!-- Passcode Alert Modal -->
-  <div class="passcode-alert">
+  <div class="passcode-overlay">
     <div class="alert-card">
       <h2>Passcode Required</h2>
-      <p>Enter local passcode to join the website.</p>
+      <p>Type your code and press <strong>Enter</strong> or click Join.</p>
 
-      <!-- Change pattern="1234" to whatever passcode you want -->
-      <input 
-        type="password" 
-        class="code-input" 
-        pattern="9843" 
-        placeholder="••••" 
-        required
-      >
-
-      <div class="status-text"></div>
-
-      <!-- Button to join -->
-      <label for="join-toggle" class="join-btn">Join Website</label>
+      <!-- Form submission on Enter checks pattern="1234" before navigating to #unlocked -->
+      <form action="#unlocked" method="get">
+        <input
+          type="password"
+          class="code-input"
+          pattern="2526"
+          placeholder="••••"
+          autofocus
+          required
+        >
+        <div class="status-text"></div>
+        <button type="submit" class="join-btn">Join to Website</button>
+      </form>
     </div>
   </div>
 
+  <main class="website-content">
+    <h1>Welcome!</h1>
+    <p>You unlocked the website using Enter or the Join button.</p>
+  </main>
+
     <div class="profiles-card">
-        
+
         <img onclick="window.location.reload() 
         alert('ចុចលើរូបញុមនឹង ស្រឡាញ់ ញុមមែន ចុះ😘')"
-         src="https://i.postimg.cc/hvsYrQyg/706078746-1478346050693050-15483.png">
-    <h2>LIM HOUR VONG</h2>
+            src="https://i.postimg.cc/hvsYrQyg/706078746-1478346050693050-15483.png">
+        <h2>LIM HOUR VONG</h2>
         <p>I'm Developer Build For Website This</p>
         <div class="Pharagrap">
-        <h1>1M followers</h1>
-         </div>
-        <a href="https://www.facebook.com/Hour09lim"
-        target="_blank"
-        onclick="alert('Well Come')"
-        class="icon_facebook">
-            <i class="fa-brands fa-facebook"></i>
-        </a>    
-            <div id="myButton" class="titlefb">
-                 <h1 class="namefb">Facebook</h1>
-            </div>
-        <div class="Popupbtn">
-            <a href="#" class="page" 
-            onclick="alert('Coming Soon...')">
-            PAGE</a>
-            <a href="#" class="persernal" onclick="alert('Comning Soon..')">PERSERNAL</a>   
+            <h1>1M followers</h1>
         </div>
-        <a href="#"
-        onclick=
-        "alert('Telegram ចូរអត់បានទេតែបេះដូងញុមអាចចូរបាន 😊')"
-        target="_self"
-        class="icon_telegram">
+        <a href="https://www.facebook.com/Hour09lim" target="_blank" onclick="alert('Well Come')" class="icon_facebook">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+        <div id="myButton" class="titlefb">
+            <h1 class="namefb">Facebook</h1>
+        </div>
+        <div class="Popupbtn">
+            <a href="#" class="page" onclick="alert('Coming Soon...')">
+                PAGE</a>
+            <a href="#" class="persernal" onclick="alert('Comning Soon..')">PERSERNAL</a>
+        </div>
+        <a href="#" onclick="alert('Telegram ចូរអត់បានទេតែបេះដូងញុមអាចចូរបាន 😊')" target="_self" class="icon_telegram">
             <i class="fa-brands fa-telegram"></i>
         </a>
-          <div class="titleTG">
-                 <h1 class="nameTG">Telegram</h1>
-            </div>
-         <a href="https://www.tiktok.com/@limhourxing90816800?is_from_webapp=1&sender_device=pc" 
-         target="_blank"
-         class="icon_tiktok">
+        <div class="titleTG">
+            <h1 class="nameTG">Telegram</h1>
+        </div>
+        <a href="https://www.tiktok.com/@limhourxing90816800?is_from_webapp=1&sender_device=pc" target="_blank"
+            class="icon_tiktok">
             <span class="tooltip">Tik Tok</span>
             <i class="fa-brands fa-tiktok"></i>
         </a>
-             <div class="titleTT">
-                 <h1 class="nameTT">TikTok</h1>
-            </div>
-         <a href="https://www.instagram.com/h.o.u.r__01/" class="icon_instagram">
+        <div class="titleTT">
+            <h1 class="nameTT">TikTok</h1>
+        </div>
+        <a href="https://www.instagram.com/h.o.u.r__01/" class="icon_instagram">
             <i class="fa-brands fa-instagram"></i>
         </a>
-            <div class="titleIG">
-                 <h1 class="nameIG">Instagram</h1>
-        </div>  
-            </div>
-            <div class="downloadfree">
-                <!-- <a href="#" 
+        <div class="titleIG">
+            <h1 class="nameIG">Instagram</h1>
+        </div>
+    </div>
+    <div class="downloadfree">
+        <!-- <a href="#" 
                 download
                 rel="noopener" class="downloadfile">
                 ទាញ់យក FONT ខ្មែរដោយឥតគិតផ្លៃ
                 <i class="fa-solid fa-download"></i>
                 </a> -->
-                    <!-- <div class="uploadfile">
+        <!-- <div class="uploadfile">
                         <output>
                             <input type="file">
                 </output>
                 </div> -->
-                <div class="scroll">
-                    <div class="container">
-                        <li class="list">
-                        <p>Thank You everyone for support Website Me</p> 
-                            </li>
-                    </div>
-                </div>
+        <div class="scroll">
+            <div class="container">
+                <li class="list">
+                    <p>Thank You everyone for support Website Me</p>
+                </li>
             </div>
+        </div>
+    </div>
     </div>
 </body>
+
 </html>
